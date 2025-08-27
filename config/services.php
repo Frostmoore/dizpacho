@@ -35,4 +35,16 @@ return [
         ],
     ],
 
+    'openai' => [
+    'key'   => env('OPENAI_API_KEY'),
+    'model' => env('OPENAI_MODEL', 'gpt-4o-mini'),
+    ],
+    
+    'twilio' => [
+        'sid'        => env('TWILIO_ACCOUNT_SID'),
+        'auth_token' => env('TWILIO_AUTH_TOKEN'),
+        'from'       => env('TWILIO_WHATSAPP_FROM'),
+    ],
+
+
 ];
